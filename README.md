@@ -22,6 +22,7 @@ Video-urile pornesc direct în pagină. Fișierele originale, la calitate maxim�
 ## 1. Valusis
 
 **Reclamă de produs realistă · concept ad, nu e o reclamă reală a brandului**
+
 Generat cu AI · personaj fictiv · 9:16 · 13 s · fără sunet
 
 https://github.com/user-attachments/assets/aec70775-80fc-45a8-ad62-f2925468f4eb
@@ -44,6 +45,7 @@ Ce arată: putem face reclame realiste, cu un om care pare filmat pe bune, făr�
 ## 2. Supercars
 
 **Video AI dintr-un previz 3D**
+
 Generat cu AI · 9:16 · 16 s
 
 https://github.com/user-attachments/assets/54083e09-b70a-4d3a-964e-689b3f52583b
@@ -66,6 +68,7 @@ Ce arată: camera și ritmul unui video AI nu sunt lăsate la noroc. Vin dintr-u
 ## 3. WICK
 
 **Scurtmetraj animat 3D**
+
 Făcut integral în Blender · 2,39:1 · 2048×858 · 22 s
 
 https://github.com/user-attachments/assets/e710111e-7247-4ede-9f6b-73c24864edc3
@@ -87,6 +90,7 @@ Ce arată: partea cinematică, un film scurt cu personaje și poveste, făcut ca
 ## 4. Clip Farm
 
 **Reclamă 3D fotorealistă · concept ad, nu e o reclamă reală · animatic v4, previzualizare care nu e la calitatea finală**
+
 9:16 · 23 s · 540×960 · muzică provizorie
 
 https://github.com/user-attachments/assets/8117f0bc-1373-45d0-8c4a-feb63bdffa7e
@@ -108,6 +112,7 @@ Ce arată: reclame de produs 100% 3D, cu mișcare de cameră și tranziții real
 ## 5. Tickle
 
 **Explainer animat · „Your Brain Won't Let You Tickle Yourself”**
+
 Voce generată cu AI · 9:16 · 74 s · în engleză
 
 https://github.com/user-attachments/assets/b2645462-a491-46d9-ac36-eb289527e29b
