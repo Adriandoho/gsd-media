@@ -15,7 +15,7 @@ Producție video cu AI și 3D: reclame, video AI controlat dintr-un previz 3D, f
 | 4 | [Clip Farm](#4-clip-farm) | Reclamă 3D (concept ad, animatic) | 9:16 · 23 s |
 | 5 | [Tickle](#5-tickle) | Explainer animat | 9:16 · 74 s |
 
-Video-urile sunt în [`videos/`](videos). Click pe imagine deschide video-ul.
+Video-urile pornesc direct în pagină. Fișierele originale, la calitate maximă, sunt în [`videos/`](videos).
 
 ---
 
@@ -24,7 +24,9 @@ Video-urile sunt în [`videos/`](videos). Click pe imagine deschide video-ul.
 **Reclamă de produs realistă · concept ad, nu e o reclamă reală a brandului**
 Generat cu AI · personaj fictiv · 9:16 · 13 s · fără sunet
 
-<a href="videos/01-valusis.mp4"><img src="posters/01-valusis.jpg" width="270" alt="Valusis"></a>
+https://github.com/user-attachments/assets/aec70775-80fc-45a8-ad62-f2925468f4eb
+
+Fișierul original: [videos/01-valusis.mp4](videos/01-valusis.mp4)
 
 Reclamă pentru ceasul Valusis Volt Skeleton, cu un personaj fotorealist pe o terasă cu vedere spre Dubai. Omul nu există: e un personaj creat cu AI, fără nicio filmare, iar ceasul rămâne fidel produsului real.
 
@@ -44,7 +46,9 @@ Ce arată: putem face reclame realiste, cu un om care pare filmat pe bune, făr�
 **Video AI dintr-un previz 3D**
 Generat cu AI · 9:16 · 16 s
 
-<a href="videos/02-supercars.mp4"><img src="posters/02-supercars.jpg" width="270" alt="Supercars"></a>
+https://github.com/user-attachments/assets/54083e09-b70a-4d3a-964e-689b3f52583b
+
+Fișierul original: [videos/02-supercars.mp4](videos/02-supercars.mp4)
 
 Am refăcut cadru cu cadru un video de referință, cu patru supercaruri și finalul GSD Media. Mișcarea camerei vine dintr-un previz 3D, iar imaginea finală e generată cu AI pe baza lui.
 
@@ -64,7 +68,9 @@ Ce arată: camera și ritmul unui video AI nu sunt lăsate la noroc. Vin dintr-u
 **Scurtmetraj animat 3D**
 Făcut integral în Blender · 2,39:1 · 2048×858 · 22 s
 
-<a href="videos/03-wick.mp4"><img src="posters/03-wick.jpg" width="560" alt="WICK"></a>
+https://github.com/user-attachments/assets/e710111e-7247-4ede-9f6b-73c24864edc3
+
+Fișierul original: [videos/03-wick.mp4](videos/03-wick.mp4)
 
 Într-o noapte geroasă, o lumânare aproape își pierde flacăra din cauza curentului de la fereastră, apoi găsește în colț o lumânare nouă, neaprinsă, și îi dă prima ei lumină.
 
@@ -83,7 +89,9 @@ Ce arată: partea cinematică, un film scurt cu personaje și poveste, făcut ca
 **Reclamă 3D fotorealistă · concept ad, nu e o reclamă reală · animatic v4, previzualizare care nu e la calitatea finală**
 9:16 · 23 s · 540×960 · muzică provizorie
 
-<a href="videos/04-clipfarm-animatic-v4.mp4"><img src="posters/04-clipfarm.jpg" width="270" alt="Clip Farm"></a>
+https://github.com/user-attachments/assets/8117f0bc-1373-45d0-8c4a-feb63bdffa7e
+
+Fișierul original: [videos/04-clipfarm-animatic-v4.mp4](videos/04-clipfarm-animatic-v4.mp4)
 
 Concept de reclamă pentru o platformă de clipping, construit pe metafora unei ferme: „plantezi” un link, „culegi” clipuri, ești plătit per vizualizare.
 
@@ -102,7 +110,9 @@ Ce arată: reclame de produs 100% 3D, cu mișcare de cameră și tranziții real
 **Explainer animat · „Your Brain Won't Let You Tickle Yourself”**
 Voce generată cu AI · 9:16 · 74 s · în engleză
 
-<a href="videos/05-tickle.mp4"><img src="posters/05-tickle.jpg" width="270" alt="Tickle"></a>
+https://github.com/user-attachments/assets/b2645462-a491-46d9-ac36-eb289527e29b
+
+Fișierul original: [videos/05-tickle.mp4](videos/05-tickle.mp4) (în pagină e la 720p, 30 fps; originalul e 1080p, 60 fps)
 
 De ce nu te poți gâdila singur: creierul prezice ce vei simți și dă volumul jos. Video-ul explică experimentul cu robotul din 1999 și de ce certurile se înăspresc.
 
