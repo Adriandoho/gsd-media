@@ -2,20 +2,27 @@
 
 Producție video cu AI și 3D: reclame, video AI controlat dintr-un previz 3D, film animat 3D și explainere animate. Cinci proiecte, cinci tipuri diferite.
 
+> [!IMPORTANT]
+> **Playerele din această pagină NU sunt la calitatea originală.**
+>
+> GitHub acceptă în README doar video-uri de maximum 10 MB, așa că toate au fost comprimate puternic ca să încapă. Calitatea din playere e considerabil mai slabă decât a fișierelor noastre: se pierd detalii, apar artefacte de compresie pe gradiente, pe zonele întunecate și în mișcările rapide. Tickle e redus în plus la 720p și 30 fps.
+>
+> **Pentru evaluare, vă rugăm să descărcați originalele** din coloana „Original” de mai jos sau din folderul [`videos/`](videos).
+
 > **De știut**
 > - Reclamele de aici (Valusis și Clip Farm) sunt **concept ads**, făcute de noi. Nu sunt reclame reale ale brandurilor.
 > - Clip Farm e **animaticul v4**: o previzualizare la 540×960, cu muzică provizorie, nu la calitatea finală.
 > - Ce e marcat „generat cu AI” e făcut cu instrumente AI generative. Personajele umane sunt fictive.
 
-| # | Video | Tip | Format |
-|---|---|---|---|
-| 1 | [Valusis](#1-valusis) | Reclamă de produs realistă (concept ad) | 9:16 · 13 s |
-| 2 | [Supercars](#2-supercars) | Video AI dintr-un previz 3D | 9:16 · 16 s |
-| 3 | [WICK](#3-wick) | Scurtmetraj animat 3D | 2,39:1 · 22 s |
-| 4 | [Clip Farm](#4-clip-farm) | Reclamă 3D (concept ad, animatic) | 9:16 · 23 s |
-| 5 | [Tickle](#5-tickle) | Explainer animat | 9:16 · 74 s |
+| # | Video | Tip | Format | Original |
+|---|---|---|---|---|
+| 1 | [Valusis](#1-valusis) | Reclamă de produs realistă (concept ad) | 9:16 · 13 s | [Descarcă (10,0 MB)](https://github.com/Adriandoho/gsd-media/raw/main/videos/01-valusis.mp4) |
+| 2 | [Supercars](#2-supercars) | Video AI dintr-un previz 3D | 9:16 · 16 s | [Descarcă (15,0 MB)](https://github.com/Adriandoho/gsd-media/raw/main/videos/02-supercars.mp4) |
+| 3 | [WICK](#3-wick) | Scurtmetraj animat 3D | 2,39:1 · 22 s | [Descarcă (15,5 MB)](https://github.com/Adriandoho/gsd-media/raw/main/videos/03-wick.mp4) |
+| 4 | [Clip Farm](#4-clip-farm) | Reclamă 3D (concept ad, animatic) | 9:16 · 23 s | [Descarcă (15,0 MB)](https://github.com/Adriandoho/gsd-media/raw/main/videos/04-clipfarm-animatic-v4.mp4) |
+| 5 | [Tickle](#5-tickle) | Explainer animat | 9:16 · 74 s | [Descarcă (28,3 MB)](https://github.com/Adriandoho/gsd-media/raw/main/videos/05-tickle.mp4) |
 
-Video-urile pornesc direct în pagină. Fișierele originale, la calitate maximă, sunt în [`videos/`](videos).
+Video-urile pornesc direct în pagină, dar comprimate. Originalele, la calitate maximă, se descarcă din coloana „Original”.
 
 ---
 
@@ -27,7 +34,10 @@ Generat cu AI · personaj fictiv · 9:16 · 13 s · fără sunet
 
 https://github.com/user-attachments/assets/aec70775-80fc-45a8-ad62-f2925468f4eb
 
-Fișierul original: [videos/01-valusis.mp4](videos/01-valusis.mp4)
+> [!WARNING]
+> Playerul de mai sus e comprimat ca să încapă în limita GitHub de 10 MB: calitate considerabil mai slabă decât originalul.
+>
+> **[Descarcă originalul (10,0 MB)](https://github.com/Adriandoho/gsd-media/raw/main/videos/01-valusis.mp4)**
 
 Reclamă pentru ceasul Valusis Volt Skeleton, cu un personaj fotorealist pe o terasă cu vedere spre Dubai. Omul nu există: e un personaj creat cu AI, fără nicio filmare, iar ceasul rămâne fidel produsului real.
 
@@ -50,7 +60,10 @@ Generat cu AI · 9:16 · 16 s
 
 https://github.com/user-attachments/assets/54083e09-b70a-4d3a-964e-689b3f52583b
 
-Fișierul original: [videos/02-supercars.mp4](videos/02-supercars.mp4)
+> [!WARNING]
+> Playerul de mai sus e comprimat ca să încapă în limita GitHub de 10 MB: calitate considerabil mai slabă decât originalul.
+>
+> **[Descarcă originalul (15,0 MB)](https://github.com/Adriandoho/gsd-media/raw/main/videos/02-supercars.mp4)**
 
 Am refăcut cadru cu cadru un video de referință, cu patru supercaruri și finalul GSD Media. Mișcarea camerei vine dintr-un previz 3D, iar imaginea finală e generată cu AI pe baza lui.
 
@@ -73,7 +86,10 @@ Făcut integral în Blender · 2,39:1 · 2048×858 · 22 s
 
 https://github.com/user-attachments/assets/e710111e-7247-4ede-9f6b-73c24864edc3
 
-Fișierul original: [videos/03-wick.mp4](videos/03-wick.mp4)
+> [!WARNING]
+> Playerul de mai sus e comprimat ca să încapă în limita GitHub de 10 MB: calitate considerabil mai slabă decât originalul.
+>
+> **[Descarcă originalul (15,5 MB)](https://github.com/Adriandoho/gsd-media/raw/main/videos/03-wick.mp4)**
 
 Într-o noapte geroasă, o lumânare aproape își pierde flacăra din cauza curentului de la fereastră, apoi găsește în colț o lumânare nouă, neaprinsă, și îi dă prima ei lumină.
 
@@ -95,7 +111,10 @@ Ce arată: partea cinematică, un film scurt cu personaje și poveste, făcut ca
 
 https://github.com/user-attachments/assets/8117f0bc-1373-45d0-8c4a-feb63bdffa7e
 
-Fișierul original: [videos/04-clipfarm-animatic-v4.mp4](videos/04-clipfarm-animatic-v4.mp4)
+> [!WARNING]
+> Playerul de mai sus e comprimat ca să încapă în limita GitHub de 10 MB: calitate considerabil mai slabă decât originalul. Atenție: chiar și originalul e o previzualizare la 540×960, nu randarea finală.
+>
+> **[Descarcă originalul (15,0 MB)](https://github.com/Adriandoho/gsd-media/raw/main/videos/04-clipfarm-animatic-v4.mp4)**
 
 Concept de reclamă pentru o platformă de clipping, construit pe metafora unei ferme: „plantezi” un link, „culegi” clipuri, ești plătit per vizualizare.
 
@@ -117,7 +136,10 @@ Voce generată cu AI · 9:16 · 74 s · în engleză
 
 https://github.com/user-attachments/assets/b2645462-a491-46d9-ac36-eb289527e29b
 
-Fișierul original: [videos/05-tickle.mp4](videos/05-tickle.mp4) (în pagină e la 720p, 30 fps; originalul e 1080p, 60 fps)
+> [!WARNING]
+> Playerul de mai sus e comprimat ca să încapă în limita GitHub de 10 MB: calitate considerabil mai slabă decât originalul. Playerul e redus și la 720p, 30 fps; originalul e 1080p, 60 fps.
+>
+> **[Descarcă originalul (28,3 MB)](https://github.com/Adriandoho/gsd-media/raw/main/videos/05-tickle.mp4)**
 
 De ce nu te poți gâdila singur: creierul prezice ce vei simți și dă volumul jos. Video-ul explică experimentul cu robotul din 1999 și de ce certurile se înăspresc.
 
